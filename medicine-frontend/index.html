@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medicine Scanner 💊</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💊 Medicine Info Finder</h1>
+
+    <!-- TEXT INPUT -->
+    <div class="card">
+        <h3>Search by Name</h3>
+        <input type="text" id="medicine" placeholder="Enter medicine name">
+        <button onclick="sendText()">Search</button>
+    </div>
+
+    <!-- IMAGE INPUT -->
+    <div class="card">
+        <h3>Upload Medicine Image</h3>
+        <input type="file" id="image">
+        <button onclick="sendImage()">Upload</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="card result">
+        <h3>Result</h3>
+        <pre id="result">Your result will appear here...</pre>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

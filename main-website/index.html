@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Healthcare Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🏥 AI Healthcare Platform</h1>
+    <p>Select a service</p>
+
+    <div class="cards">
+
+        <!-- MEDICINE -->
+        <div class="card" onclick="goToMedicine()">
+            <h2>💊 Medicine Authenticity</h2>
+            <p>Scan medicines & get details</p>
+        </div>
+
+        <!-- SIGN LANGUAGE -->
+        <div class="card" onclick="goToSign()">
+            <h2>🧏 Accessibility (Deaf & Dumb)</h2>
+            <p>Sign language → speech</p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function goToMedicine() {
+    window.location.href = "http://127.0.0.1:5500/medicine-frontend/index.html";
+}
+
+function goToSign() {
+    window.location.href = "http://localhost:3000";
+}
+</script>
+
+</body>
+</html>
